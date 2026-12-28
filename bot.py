@@ -35,12 +35,17 @@ def telegram(method, data=None):
         json=data or {},
         timeout=30
     )
-    response.raise_for_status()
 
-    result = response.json()
+    try:
+        result = response.json()
+    except ValueError:
+        response.raise_for_status()
+        raise RuntimeError("Telegram повернув некоректну відповідь")
 
     if not result.get("ok"):
-        raise RuntimeError(result.get("description", "Telegram API error"))
+        raise RuntimeError(
+            f"Telegram API error: {result.get('description')}"
+        )
 
     return result["result"]
 
