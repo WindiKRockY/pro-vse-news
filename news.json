@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-28T16:13:15.111486+02:00",
-  "total_found": 40,
+  "updated_at": "2026-12-28T16:21:23.255637+02:00",
+  "total_found": 112,
   "total_today": 1,
   "daily_limit": 20,
   "selected_this_run": 1,
   "categories": {
-    "Україна та світ": 1
+    "Український спорт": 1
   },
   "news": [
     {
-      "category": "Україна та світ",
-      "title": "Лідер демократів у Сенаті про рішення Трампа вдарити по Кубі: Президент не попередив Конгрес і народ США",
-      "description": "Сенатор-демократ Чак Шумер, який має стати лідером демократичної більшості у Сенаті США на початку січня, повідомив, що адміністрація президента Трампа не проводила консультацій з Конгресом перед тим, як завдати повітряних ударів по Кубу.",
-      "link": "https://www.pravda.com.ua/news/2026/12/28/8069762/",
-      "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/f/c/985941/fc381578879b1ae4cc669cca960310ae.jpeg",
-      "source": "www.pravda.com.ua",
-      "published": "2026-12-28T16:08:00+02:00"
+      "category": "Український спорт",
+      "title": "Ямаль – третий. Определился главный фаворит на получение Золотого мяча 2027",
+      "description": "Бразилец Рафинья опередил француза Килиана Мбаппе и разместился на первой позиции",
+      "link": "https://sport.ua/news/937980-yamal-tretiy-opredelilsya-glavniy-favorit-na-poluchenie-zolotogo-myacha-2027",
+      "image": "https://pic.sport.ua/images/news/0/23/89/orig_937980-1798455640.jpg",
+      "source": "sport.ua",
+      "published": "2026-12-28T16:21:00+02:00"
     }
   ]
 }
