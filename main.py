@@ -11,7 +11,7 @@ from zoneinfo import ZoneInfo
 from urllib.parse import urlparse
 
 # =====================================
-# ПРО ВСЕ — NEWS COLLECTOR V3
+# PRO VSE — NEWS COLLECTOR V4
 # =====================================
 
 MAX_DAILY = 20
@@ -23,26 +23,28 @@ OUTPUT_FILE = "news.json"
 
 TZ = ZoneInfo("Europe/Kyiv")
 
-# Кількість новин на день
 QUOTAS = {
     "Спорт": 7,
-    "Україна та світ": 5,
+    "Український спорт": 5,
     "Технології та ШІ": 5,
     "Кіберспорт": 3,
 }
 
-# Джерела новин
+# =====================================
+# ДЖЕРЕЛА НОВИН
+# =====================================
+
 SOURCES = {
     "Спорт": [
         "https://www.espn.com/espn/rss/soccer/news",
-        "https://www.espn.com/espn/rss/boxing/news",
-        "https://www.espn.com/espn/rss/mma/news",
-        "https://www.espn.com/espn/rss/tennis/news",
-        "https://www.espn.com/espn/rss/nba/news",
+        "https://www.skysports.com/rss/12040",
+        "https://feeds.bbci.co.uk/sport/rss.xml",
     ],
 
-    "Кіберспорт": [
-        "https://www.hltv.org/rss/news",
+    "Український спорт": [
+        "https://sport.ua/rss/all",
+        "https://www.ua-football.com/rss/all.xml",
+        "https://football.ua/rss2.ashx",
     ],
 
     "Технології та ШІ": [
@@ -50,14 +52,13 @@ SOURCES = {
         "https://www.theverge.com/rss/index.xml",
     ],
 
-    "Україна та світ": [
-        "https://www.pravda.com.ua/rss/",
-        "https://www.ukrinform.ua/rss",
+    "Кіберспорт": [
+        "https://www.hltv.org/rss/news",
     ],
 }
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 PRO-VSE-News-Bot/3.0"
+    "User-Agent": "Mozilla/5.0 PRO-VSE-News-Bot/4.0"
 }
 
 
@@ -72,7 +73,7 @@ def clean_text(value):
 
 
 # =====================================
-# ПОШУК ФОТОГРАФІЇ
+# ПОШУК ФОТО
 # =====================================
 
 def get_image(entry):
@@ -130,25 +131,19 @@ def get_published(entry):
 
 
 # =====================================
-# ІСТОРІЯ НОВИН
+# ІСТОРІЯ
 # =====================================
 
 def load_history():
 
     try:
+        with open(HISTORY_FILE, "r", encoding="utf-8") as f:
+            history = json.load(f)
 
-        with open(
-            HISTORY_FILE,
-            "r",
-            encoding="utf-8"
-        ) as file:
+        if not isinstance(history, dict):
+            raise ValueError("Invalid history")
 
-            history = json.load(file)
-
-            if not isinstance(history, dict):
-                raise ValueError("Invalid history")
-
-            return history
+        return history
 
     except (FileNotFoundError, json.JSONDecodeError, ValueError):
 
@@ -170,10 +165,7 @@ def collect_news():
     seen_now = set()
 
     now = datetime.now(TZ)
-
-    oldest = now - timedelta(
-        hours=MAX_AGE_HOURS
-    )
+    oldest = now - timedelta(hours=MAX_AGE_HOURS)
 
     for category, feeds in SOURCES.items():
 
@@ -191,21 +183,12 @@ def collect_news():
 
                 response.raise_for_status()
 
-                feed = feedparser.parse(
-                    response.content
-                )
+                feed = feedparser.parse(response.content)
 
                 for entry in feed.entries:
 
-                    title = clean_text(
-                        entry.get("title")
-                    )
-
-                    link = entry.get(
-                        "link",
-                        ""
-                    ).strip()
-
+                    title = clean_text(entry.get("title"))
+                    link = entry.get("link", "").strip()
                     published = get_published(entry)
 
                     if not title or not link or not published:
@@ -223,23 +206,15 @@ def collect_news():
                     seen_now.add(link)
 
                     news.append({
-
                         "category": category,
-
                         "title": title,
-
                         "description": clean_text(
                             entry.get("summary", "")
                         )[:700],
-
                         "link": link,
-
                         "image": get_image(entry),
-
                         "source": urlparse(link).netloc,
-
                         "published": published.isoformat(),
-
                     })
 
                 print(f"OK: {feed_url}")
@@ -274,21 +249,10 @@ def select_news(candidates, history):
             "today_news": []
         }
 
-    counts = history.setdefault(
-        "counts",
-        {}
-    )
+    counts = history.setdefault("counts", {})
+    seen = set(history.get("seen", []))
+    today_news = history.setdefault("today_news", [])
 
-    seen = set(
-        history.get("seen", [])
-    )
-
-    today_news = history.setdefault(
-        "today_news",
-        []
-    )
-
-    # Не перевищуємо денний ліміт
     if len(today_news) >= MAX_DAILY:
         return [], history
 
@@ -300,46 +264,30 @@ def select_news(candidates, history):
             break
 
         available = [
-
             item for item in candidates
-
             if item["link"] not in seen
-
             and item["category"] in QUOTAS
-
-            and counts.get(
-                item["category"],
-                0
-            ) < QUOTAS[item["category"]]
-
+            and counts.get(item["category"], 0)
+                < QUOTAS[item["category"]]
         ]
 
         if not available:
             break
 
-        # Спочатку категорії з найменшим
-        # заповненням денної квоти.
         available.sort(
             key=lambda item: (
-
-                counts.get(
-                    item["category"],
-                    0
-                ) / QUOTAS[item["category"]],
-
+                counts.get(item["category"], 0)
+                / QUOTAS[item["category"]],
                 -datetime.fromisoformat(
                     item["published"]
                 ).timestamp()
-
             )
         )
 
         item = available[0]
 
         selected.append(item)
-
         today_news.append(item)
-
         seen.add(item["link"])
 
         category = item["category"]
@@ -354,91 +302,48 @@ def select_news(candidates, history):
 
 
 # =====================================
-# ЗБЕРЕЖЕННЯ РЕЗУЛЬТАТІВ
+# ЗБЕРЕЖЕННЯ
 # =====================================
 
-def save_results(
-    selected,
-    history,
-    candidates_count
-):
+def save_results(selected, history, candidates_count):
 
-    with open(
-        HISTORY_FILE,
-        "w",
-        encoding="utf-8"
-    ) as file:
-
+    with open(HISTORY_FILE, "w", encoding="utf-8") as f:
         json.dump(
             history,
-            file,
+            f,
             ensure_ascii=False,
             indent=2
         )
 
     result = {
-
-        "updated_at": datetime.now(
-            TZ
-        ).isoformat(),
-
+        "updated_at": datetime.now(TZ).isoformat(),
         "total_found": candidates_count,
-
-        "total_today": len(
-            history.get("today_news", [])
-        ),
-
+        "total_today": len(history.get("today_news", [])),
         "daily_limit": MAX_DAILY,
-
         "selected_this_run": len(selected),
-
-        "categories": history.get(
-            "counts",
-            {}
-        ),
-
-        "news": history.get(
-            "today_news",
-            []
-        )
-
+        "categories": history.get("counts", {}),
+        "news": history.get("today_news", [])
     }
 
-    with open(
-        OUTPUT_FILE,
-        "w",
-        encoding="utf-8"
-    ) as file:
-
+    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(
             result,
-            file,
+            f,
             ensure_ascii=False,
             indent=2
         )
 
     print("\n============================")
-
     print(f"Знайдено: {candidates_count}")
-
     print(f"Відібрано зараз: {len(selected)}")
-
-    print(
-        f"Всього сьогодні: {result['total_today']}"
-    )
-
+    print(f"Всього сьогодні: {result['total_today']}")
     print("============================")
 
     for item in selected:
 
         print(f"\n[{item['category']}]")
-
         print(item["title"])
-
-        print(
-            f"Фото: {item['image'] or 'Немає'}"
-        )
-
+        print(f"Фото: {item['image'] or 'Немає'}")
         print(item["link"])
 
 
@@ -462,4 +367,3 @@ if __name__ == "__main__":
         history,
         len(candidates)
     )
-
