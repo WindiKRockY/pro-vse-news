@@ -4,7 +4,7 @@ name: PRO VSE Telegram Moderation
 on:
   workflow_dispatch:
   schedule:
-    - cron: "3,13,23,33,43,53 * * * *"
+    - cron: "8,18,28,38,48,58  * * * *"
 
 permissions:
   contents: write
