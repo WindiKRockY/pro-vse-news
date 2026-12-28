@@ -1,0 +1,45 @@
+
+name: PRO VSE Telegram Moderation
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/5 * * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pro-vse-state
+  cancel-in-progress: false
+
+jobs:
+  moderation:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Download repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install libraries
+        run: pip install requests
+
+      - name: Process Telegram buttons
+        run: python bot.py --poll
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          ADMIN_ID: ${{ secrets.ADMIN_ID }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
+
+      - name: Save moderation state
+        run: |
+          git config user.name "PRO VSE Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add pending.json bot_state.json
+          git diff --cached --quiet || git commit -m "Update moderation state"
+          git push
