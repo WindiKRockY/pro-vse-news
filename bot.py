@@ -50,6 +50,17 @@ def telegram(method, data=None):
     return result["result"]
 
 
+def answer_callback(callback_id, text):
+    """Відповідає на натискання кнопки без аварійного завершення."""
+    try:
+        telegram("answerCallbackQuery", {
+            "callback_query_id": callback_id,
+            "text": text
+        })
+    except Exception as error:
+        print(f"Не вдалося відповісти на callback: {error}")
+
+
 def make_post(item):
     title = html.escape(item.get("title", ""))
     description = html.escape(item.get("description", ""))
@@ -61,7 +72,10 @@ def make_post(item):
         "Кіберспорт": "#Кіберспорт"
     }
 
-    hashtag = categories.get(item.get("category"), "#Новини")
+    hashtag = categories.get(
+        item.get("category"),
+        "#Новини"
+    )
 
     text = f"<b>{title}</b>"
 
@@ -87,10 +101,10 @@ def send_for_approval():
         return
 
     item = today_news[-1]
-
     link = item.get("link", "")
 
     if not link:
+        print("У новини немає посилання.")
         return
 
     news_id = hashlib.sha256(
@@ -175,7 +189,10 @@ def publish(item):
                 "caption": text[:1000],
                 "parse_mode": "HTML"
             })
+
+            print("Новину опубліковано з фото.")
             return
+
         except Exception as error:
             print("Помилка фото, надсилаємо текст:", error)
 
@@ -185,6 +202,24 @@ def publish(item):
         "parse_mode": "HTML",
         "disable_web_page_preview": True
     })
+
+    print("Новину опубліковано текстом.")
+
+
+def remove_buttons(message):
+    if not message:
+        return
+
+    try:
+        telegram("editMessageReplyMarkup", {
+            "chat_id": message["chat"]["id"],
+            "message_id": message["message_id"],
+            "reply_markup": {
+                "inline_keyboard": []
+            }
+        })
+    except Exception as error:
+        print("Не вдалося прибрати кнопки:", error)
 
 
 def process_updates():
@@ -198,72 +233,97 @@ def process_updates():
     })
 
     for update in updates:
-        state["offset"] = update["update_id"] + 1
-
+        update_id = update["update_id"]
         callback = update.get("callback_query")
 
         if not callback:
+            state["offset"] = update_id + 1
+            save_json(STATE_FILE, state)
             continue
 
         callback_id = callback["id"]
         user = callback.get("from", {})
         data = callback.get("data", "")
+        message = callback.get("message", {})
 
+        # Перевіряємо адміністратора
         if user.get("id") != ADMIN_ID:
-            telegram("answerCallbackQuery", {
-                "callback_query_id": callback_id,
-                "text": "Немає дозволу."
-            })
+            answer_callback(callback_id, "Немає дозволу.")
+
+            state["offset"] = update_id + 1
+            save_json(STATE_FILE, state)
             continue
 
         try:
             action, news_id = data.split(":", 1)
         except ValueError:
+            answer_callback(callback_id, "Невідома команда.")
+
+            state["offset"] = update_id + 1
+            save_json(STATE_FILE, state)
             continue
 
         entry = pending["items"].get(news_id)
 
         if not entry or entry["status"] != "pending":
-            telegram("answerCallbackQuery", {
-                "callback_query_id": callback_id,
-                "text": "Цю новину вже оброблено."
-            })
+            answer_callback(
+                callback_id,
+                "Цю новину вже оброблено."
+            )
+
+            remove_buttons(message)
+
+            state["offset"] = update_id + 1
+            save_json(STATE_FILE, state)
             continue
 
         if action == "approve":
-            publish(entry["item"])
-            entry["status"] = "published"
-            answer = "Новину опубліковано!"
+            try:
+                publish(entry["item"])
+
+                entry["status"] = "published"
+                answer = "Новину опубліковано!"
+
+            except Exception as error:
+                print("Помилка публікації:", error)
+
+                answer_callback(
+                    callback_id,
+                    "Помилка публікації. Спробуй ще раз."
+                )
+                continue
+
         elif action == "reject":
             entry["status"] = "rejected"
             answer = "Новину відхилено."
+
         else:
+            answer_callback(callback_id, "Невідома команда.")
             continue
 
-        telegram("answerCallbackQuery", {
-            "callback_query_id": callback_id,
-            "text": answer
-        })
+        # Спочатку зберігаємо результат обробки
+        save_json(PENDING_FILE, pending)
 
-        message = callback.get("message", {})
+        state["offset"] = update_id + 1
+        save_json(STATE_FILE, state)
 
-        if message:
-            telegram("editMessageReplyMarkup", {
-                "chat_id": message["chat"]["id"],
-                "message_id": message["message_id"],
-                "reply_markup": {"inline_keyboard": []}
-            })
+        # Потім відповідаємо Telegram
+        answer_callback(callback_id, answer)
+
+        # Прибираємо кнопки
+        remove_buttons(message)
 
         print(answer)
 
-    save_json(STATE_FILE, state)
-    save_json(PENDING_FILE, pending)
+    print("Обробку Telegram завершено.")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
+
     parser.add_argument("--send", action="store_true")
     parser.add_argument("--poll", action="store_true")
+
     args = parser.parse_args()
 
     if args.send:
