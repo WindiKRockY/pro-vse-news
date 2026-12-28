@@ -12,6 +12,19 @@
       },
       "status": "pending",
       "message_id": 3
+    },
+    "1e308afd8ab47f91": {
+      "item": {
+        "category": "Український спорт",
+        "title": "Карлос Алькарас – Лоренцо Музетти. Смотреть онлайн. LIVE трансляция",
+        "description": "Смотрите видеотрансляцию матча 1/2 финала турнира Six Kings Slam",
+        "link": "https://sport.ua/news/938021-karlos-alkaras-lorentso-muzetti-smotret-onlayn-live-translyatsiya",
+        "image": "https://pic.sport.ua/images/news/0/23/90/orig_938021-1798465668.jpg",
+        "source": "sport.ua",
+        "published": "2026-12-28T18:30:00+02:00"
+      },
+      "status": "pending",
+      "message_id": 4
     }
   }
 }
