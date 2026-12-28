@@ -1,17 +1,20 @@
 
-name: PRO VSE News Collector
+name: PRO VSE Telegram Moderation
 
 on:
   workflow_dispatch:
-
   schedule:
-    - cron: "7 * * * *"
+    - cron: "*/5 * * * *"
 
 permissions:
   contents: write
 
+concurrency:
+  group: pro-vse-state
+  cancel-in-progress: false
+
 jobs:
-  collect-news:
+  moderation:
     runs-on: ubuntu-latest
 
     steps:
@@ -24,15 +27,19 @@ jobs:
           python-version: "3.12"
 
       - name: Install libraries
-        run: pip install -r requirements.txt
+        run: pip install requests
 
-      - name: Collect news
-        run: python main.py
+      - name: Process Telegram buttons
+        run: python bot.py --poll
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          ADMIN_ID: ${{ secrets.ADMIN_ID }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
 
-      - name: Save collected news
+      - name: Save moderation state
         run: |
           git config user.name "PRO VSE Bot"
           git config user.email "bot@users.noreply.github.com"
-          git add news.json
-          git diff --cached --quiet || git commit -m "Update news"
+          git add pending.json bot_state.json
+          git diff --cached --quiet || git commit -m "Update moderation state"
           git push
