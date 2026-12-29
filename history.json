@@ -3,15 +3,17 @@
   "counts": {
     "Український спорт": 1,
     "Спорт": 1,
-    "Технології та ШІ": 1
+    "Технології та ШІ": 1,
+    "Кіберспорт": 1
   },
   "seen": [
+    "https://www.hltv.org/news/46328/top-20-players-of-2026-heavygod-14",
     "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
-    "https://www.hltv.org/news/46326/top-20-players-of-2026-niko-15",
-    "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-    "https://www.skysports.com/cricket/live-blog/12040/13628240/south-africa-vs-england-second-test-day-four-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
     "https://sport.ua/news/938021-karlos-alkaras-lorentso-muzetti-smotret-onlayn-live-translyatsiya",
-    "https://sport.ua/news/938168-ronni-osallivan-proigral-dramatichniy-final-british-open-sredi-veteranov"
+    "https://www.hltv.org/news/46326/top-20-players-of-2026-niko-15",
+    "https://sport.ua/news/938168-ronni-osallivan-proigral-dramatichniy-final-british-open-sredi-veteranov",
+    "https://www.skysports.com/cricket/live-blog/12040/13628240/south-africa-vs-england-second-test-day-four-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
+    "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale"
   ],
   "today_news": [
     {
@@ -40,6 +42,15 @@
       "image": null,
       "source": "www.theverge.com",
       "published": "2026-12-29T18:04:50+02:00"
+    },
+    {
+      "category": "Кіберспорт",
+      "title": "Top 20 players of 2026: HeavyGod (14)",
+      "description": "After narrowly missing out on the list in 2025, HeavyGod makes his debut on the Top 20 players by putting up impressive resistance in a tough year for G2. The list is brought to you by 1xBet, SkinClub and ATK Gear.",
+      "link": "https://www.hltv.org/news/46328/top-20-players-of-2026-heavygod-14",
+      "image": "https://img-cdn.hltv.org/gallerypicture/5jqWsEsy5coTfFwz_5xQlB.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=1739%2C94%2C2511%2C1669&w=800&s=cd4469fb83680b47716a1269e9515434",
+      "source": "www.hltv.org",
+      "published": "2026-12-29T18:00:00+02:00"
     }
   ]
 }
