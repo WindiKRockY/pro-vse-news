@@ -116,6 +116,19 @@
       },
       "status": "pending",
       "message_id": 11
+    },
+    "1666d41a569d401e": {
+      "item": {
+        "category": "Спорт",
+        "title": "Chelsea open to selling Fofana - Wednesday's gossip",
+        "description": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/537d/live/36c53180-03ba-11f2-94e4-85c06d6c7043.png",
+        "source": "www.bbc.co.uk",
+        "published": "2026-12-30T00:32:54+02:00"
+      },
+      "status": "pending",
+      "message_id": 12
     }
   }
 }
