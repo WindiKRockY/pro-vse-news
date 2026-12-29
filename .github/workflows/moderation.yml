@@ -11,7 +11,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: pro-vse-telegram-moderation
+  group: pro-vse-state
   cancel-in-progress: false
 
 jobs:
