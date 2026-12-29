@@ -1,12 +1,13 @@
 {
-  "updated_at": "2026-12-29T10:05:50.666438+02:00",
-  "total_found": 103,
-  "total_today": 2,
+  "updated_at": "2026-12-29T18:28:42.394194+02:00",
+  "total_found": 111,
+  "total_today": 3,
   "daily_limit": 20,
   "selected_this_run": 1,
   "categories": {
     "Український спорт": 1,
-    "Спорт": 1
+    "Спорт": 1,
+    "Технології та ШІ": 1
   },
   "news": [
     {
@@ -26,6 +27,15 @@
       "image": "https://e0.365dm.com/26/12/1920x1080/skysports-joe-root-england-test-cricket_7443417.jpg?20261229064413",
       "source": "www.skysports.com",
       "published": "2026-12-29T09:40:00+02:00"
+    },
+    {
+      "category": "Технології та ШІ",
+      "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+      "description": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser video includes a glimpse at the design, which looks like a light […]",
+      "link": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+      "image": null,
+      "source": "www.theverge.com",
+      "published": "2026-12-29T18:04:50+02:00"
     }
   ]
 }

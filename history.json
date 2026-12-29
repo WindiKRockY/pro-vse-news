@@ -2,14 +2,16 @@
   "date": "2026-12-29",
   "counts": {
     "Український спорт": 1,
-    "Спорт": 1
+    "Спорт": 1,
+    "Технології та ШІ": 1
   },
   "seen": [
-    "https://sport.ua/news/938168-ronni-osallivan-proigral-dramatichniy-final-british-open-sredi-veteranov",
-    "https://sport.ua/news/938021-karlos-alkaras-lorentso-muzetti-smotret-onlayn-live-translyatsiya",
-    "https://www.skysports.com/cricket/live-blog/12040/13628240/south-africa-vs-england-second-test-day-four-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
+    "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+    "https://www.hltv.org/news/46326/top-20-players-of-2026-niko-15",
     "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-    "https://www.hltv.org/news/46326/top-20-players-of-2026-niko-15"
+    "https://www.skysports.com/cricket/live-blog/12040/13628240/south-africa-vs-england-second-test-day-four-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
+    "https://sport.ua/news/938021-karlos-alkaras-lorentso-muzetti-smotret-onlayn-live-translyatsiya",
+    "https://sport.ua/news/938168-ronni-osallivan-proigral-dramatichniy-final-british-open-sredi-veteranov"
   ],
   "today_news": [
     {
@@ -29,6 +31,15 @@
       "image": "https://e0.365dm.com/26/12/1920x1080/skysports-joe-root-england-test-cricket_7443417.jpg?20261229064413",
       "source": "www.skysports.com",
       "published": "2026-12-29T09:40:00+02:00"
+    },
+    {
+      "category": "Технології та ШІ",
+      "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+      "description": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser video includes a glimpse at the design, which looks like a light […]",
+      "link": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+      "image": null,
+      "source": "www.theverge.com",
+      "published": "2026-12-29T18:04:50+02:00"
     }
   ]
 }
