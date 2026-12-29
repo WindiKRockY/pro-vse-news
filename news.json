@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-29T19:06:03.562217+02:00",
+  "updated_at": "2026-12-29T19:10:50.367082+02:00",
   "total_found": 112,
-  "total_today": 4,
+  "total_today": 5,
   "daily_limit": 20,
   "selected_this_run": 1,
   "categories": {
     "Український спорт": 1,
-    "Спорт": 1,
+    "Спорт": 2,
     "Технології та ШІ": 1,
     "Кіберспорт": 1
   },
@@ -46,6 +46,15 @@
       "image": "https://img-cdn.hltv.org/gallerypicture/5jqWsEsy5coTfFwz_5xQlB.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=1739%2C94%2C2511%2C1669&w=800&s=cd4469fb83680b47716a1269e9515434",
       "source": "www.hltv.org",
       "published": "2026-12-29T18:00:00+02:00"
+    },
+    {
+      "category": "Спорт",
+      "title": "Bunting ends the run of Van Barneveld to cruise into last 16 of Worlds",
+      "description": "Two-time semi-finalist Stephen Bunting brought Raymond van Barneveld's World Darts Championship campaign to an end with victory over the Dutch icon on Tuesday afternoon..",
+      "link": "https://www.skysports.com/darts/news/12040/13628301/world-darts-championship-stephen-bunting-dominates-raymond-van-barneveld-as-dave-chisnall-and-cam-crabtree-both-win",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-stephen-bunting-darts_7443769.jpg?20261229162049",
+      "source": "www.skysports.com",
+      "published": "2026-12-29T19:00:00+02:00"
     }
   ]
 }
