@@ -1,20 +1,23 @@
+
 name: PRO VSE News Collector
 
 on:
   workflow_dispatch:
+
   schedule:
-    - cron: "7 * * * *"
+    - cron: "12,27,42,57 * * * *"
 
 permissions:
   contents: write
 
 concurrency:
-  group: pro-vse-state
+  group: pro-vse-news-collector
   cancel-in-progress: false
 
 jobs:
   collect:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
       - name: Download repository
@@ -45,4 +48,5 @@ jobs:
           git add news.json history.json pending.json
           git diff --cached --quiet || git commit -m "Update collected news"
           git push
+
 
