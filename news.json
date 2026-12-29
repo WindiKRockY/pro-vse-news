@@ -1,11 +1,12 @@
 {
-  "updated_at": "2026-12-29T02:36:19.380509+02:00",
-  "total_found": 105,
-  "total_today": 1,
+  "updated_at": "2026-12-29T10:05:50.666438+02:00",
+  "total_found": 103,
+  "total_today": 2,
   "daily_limit": 20,
   "selected_this_run": 1,
   "categories": {
-    "Український спорт": 1
+    "Український спорт": 1,
+    "Спорт": 1
   },
   "news": [
     {
@@ -16,6 +17,15 @@
       "image": "https://pic.sport.ua/images/news/0/23/90/orig_938168-1798502646.jpg",
       "source": "sport.ua",
       "published": "2026-12-29T02:09:00+02:00"
+    },
+    {
+      "category": "Спорт",
+      "title": "Rain delays start to day four as South Africa lead England by 385 LIVE!",
+      "description": "",
+      "link": "https://www.skysports.com/cricket/live-blog/12040/13628240/south-africa-vs-england-second-test-day-four-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-joe-root-england-test-cricket_7443417.jpg?20261229064413",
+      "source": "www.skysports.com",
+      "published": "2026-12-29T09:40:00+02:00"
     }
   ]
 }
