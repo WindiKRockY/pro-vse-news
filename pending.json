@@ -38,6 +38,19 @@
       },
       "status": "published",
       "message_id": 5
+    },
+    "27e1365551ad8670": {
+      "item": {
+        "category": "Український спорт",
+        "title": "Ронни О'Салливан проиграл драматичный финал British Open среди ветеранов",
+        "description": "В решающем матче Джо Перри обыграл 7-кратного чемпиона мира",
+        "link": "https://sport.ua/news/938168-ronni-osallivan-proigral-dramatichniy-final-british-open-sredi-veteranov",
+        "image": "https://pic.sport.ua/images/news/0/23/90/orig_938168-1798502646.jpg",
+        "source": "sport.ua",
+        "published": "2026-12-29T02:09:00+02:00"
+      },
+      "status": "pending",
+      "message_id": 6
     }
   }
 }
