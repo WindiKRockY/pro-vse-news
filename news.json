@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-29T19:10:50.367082+02:00",
-  "total_found": 112,
-  "total_today": 5,
+  "updated_at": "2026-12-29T19:11:43.271515+02:00",
+  "total_found": 120,
+  "total_today": 6,
   "daily_limit": 20,
   "selected_this_run": 1,
   "categories": {
-    "Український спорт": 1,
+    "Український спорт": 2,
     "Спорт": 2,
     "Технології та ШІ": 1,
     "Кіберспорт": 1
@@ -55,6 +55,15 @@
       "image": "https://e0.365dm.com/26/12/1920x1080/skysports-stephen-bunting-darts_7443769.jpg?20261229162049",
       "source": "www.skysports.com",
       "published": "2026-12-29T19:00:00+02:00"
+    },
+    {
+      "category": "Український спорт",
+      "title": "Капитан ПСЖ едва снова не стал жертвой ограбления",
+      "description": "Маркиньос сообщил об инциденте в полицию",
+      "link": "https://sport.ua/news/938344-kapitan-pszh-edva-snova-ne-stal-zhertvoy-ogrableniya",
+      "image": "https://pic.sport.ua/images/news/0/23/91/orig_938344-1798563630.jpg",
+      "source": "sport.ua",
+      "published": "2026-12-29T18:59:00+02:00"
     }
   ]
 }

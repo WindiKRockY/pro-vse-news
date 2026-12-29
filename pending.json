@@ -103,6 +103,19 @@
       },
       "status": "pending",
       "message_id": 10
+    },
+    "78e1b7cd1eca08b0": {
+      "item": {
+        "category": "Український спорт",
+        "title": "Капитан ПСЖ едва снова не стал жертвой ограбления",
+        "description": "Маркиньос сообщил об инциденте в полицию",
+        "link": "https://sport.ua/news/938344-kapitan-pszh-edva-snova-ne-stal-zhertvoy-ogrableniya",
+        "image": "https://pic.sport.ua/images/news/0/23/91/orig_938344-1798563630.jpg",
+        "source": "sport.ua",
+        "published": "2026-12-29T18:59:00+02:00"
+      },
+      "status": "pending",
+      "message_id": 11
     }
   }
 }
