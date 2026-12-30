@@ -155,6 +155,19 @@
       },
       "status": "pending",
       "message_id": 14
+    },
+    "02057304a8d6167a": {
+      "item": {
+        "category": "Спорт",
+        "title": "Match of the Day: Premier League highlights",
+        "description": "All the goals from the final round of Premier League fixtures in 2026.",
+        "link": "https://www.bbc.co.uk/iplayer/episode/m0035zxm?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvtwg3.jpg",
+        "source": "www.bbc.co.uk",
+        "published": "2026-12-31T02:06:04+02:00"
+      },
+      "status": "pending",
+      "message_id": 15
     }
   }
 }

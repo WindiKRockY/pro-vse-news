@@ -1,41 +1,21 @@
 {
-  "updated_at": "2026-12-30T12:36:52.541116+02:00",
-  "total_found": 103,
-  "total_today": 3,
+  "updated_at": "2026-12-31T01:20:44.944882+02:00",
+  "total_found": 105,
+  "total_today": 1,
   "daily_limit": 20,
   "selected_this_run": 1,
   "categories": {
-    "Спорт": 1,
-    "Український спорт": 1,
-    "Технології та ШІ": 1
+    "Спорт": 1
   },
   "news": [
     {
       "category": "Спорт",
-      "title": "Chelsea open to selling Fofana - Wednesday's gossip",
-      "description": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/537d/live/36c53180-03ba-11f2-94e4-85c06d6c7043.png",
+      "title": "Match of the Day: Premier League highlights",
+      "description": "All the goals from the final round of Premier League fixtures in 2026.",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m0035zxm?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvtwg3.jpg",
       "source": "www.bbc.co.uk",
-      "published": "2026-12-30T00:32:54+02:00"
-    },
-    {
-      "category": "Український спорт",
-      "title": "Арда Туран нашел нового забивного нападающего для Шахтера",
-      "description": "Канте может получить шанс в основной команде",
-      "link": "https://sport.ua/news/923765-arda-turan-nashel-novogo-rezultativnogo-napadayushchego-dlya-shahtera",
-      "image": "https://pic.sport.ua/images/news/0/23/18/orig_923765-1794386099.jpg",
-      "source": "sport.ua",
-      "published": "2026-12-30T04:57:00+02:00"
-    },
-    {
-      "category": "Технології та ШІ",
-      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
-      "description": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The […]",
-      "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
-      "image": null,
-      "source": "www.theverge.com",
-      "published": "2026-12-30T01:24:45+02:00"
+      "published": "2026-12-31T02:06:04+02:00"
     }
   ]
 }
