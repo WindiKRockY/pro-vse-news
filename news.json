@@ -1,12 +1,13 @@
 {
-  "updated_at": "2026-12-30T05:01:47.298012+02:00",
-  "total_found": 104,
-  "total_today": 2,
+  "updated_at": "2026-12-30T12:36:52.541116+02:00",
+  "total_found": 103,
+  "total_today": 3,
   "daily_limit": 20,
   "selected_this_run": 1,
   "categories": {
     "Спорт": 1,
-    "Український спорт": 1
+    "Український спорт": 1,
+    "Технології та ШІ": 1
   },
   "news": [
     {
@@ -26,6 +27,15 @@
       "image": "https://pic.sport.ua/images/news/0/23/18/orig_923765-1794386099.jpg",
       "source": "sport.ua",
       "published": "2026-12-30T04:57:00+02:00"
+    },
+    {
+      "category": "Технології та ШІ",
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "description": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The […]",
+      "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "image": null,
+      "source": "www.theverge.com",
+      "published": "2026-12-30T01:24:45+02:00"
     }
   ]
 }

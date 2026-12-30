@@ -2,20 +2,22 @@
   "date": "2026-12-30",
   "counts": {
     "Спорт": 1,
-    "Український спорт": 1
+    "Український спорт": 1,
+    "Технології та ШІ": 1
   },
   "seen": [
-    "https://sport.ua/news/923765-arda-turan-nashel-novogo-rezultativnogo-napadayushchego-dlya-shahtera",
-    "https://sport.ua/news/938168-ronni-osallivan-proigral-dramatichniy-final-british-open-sredi-veteranov",
-    "https://sport.ua/news/938021-karlos-alkaras-lorentso-muzetti-smotret-onlayn-live-translyatsiya",
-    "https://www.skysports.com/darts/news/12040/13628301/world-darts-championship-stephen-bunting-dominates-raymond-van-barneveld-as-dave-chisnall-and-cam-crabtree-both-win",
-    "https://www.skysports.com/cricket/live-blog/12040/13628240/south-africa-vs-england-second-test-day-four-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
-    "https://www.hltv.org/news/46326/top-20-players-of-2026-niko-15",
     "https://www.hltv.org/news/46328/top-20-players-of-2026-heavygod-14",
-    "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-    "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
     "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
-    "https://sport.ua/news/938344-kapitan-pszh-edva-snova-ne-stal-zhertvoy-ogrableniya"
+    "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+    "https://sport.ua/news/923765-arda-turan-nashel-novogo-rezultativnogo-napadayushchego-dlya-shahtera",
+    "https://www.skysports.com/darts/news/12040/13628301/world-darts-championship-stephen-bunting-dominates-raymond-van-barneveld-as-dave-chisnall-and-cam-crabtree-both-win",
+    "https://www.hltv.org/news/46326/top-20-players-of-2026-niko-15",
+    "https://www.skysports.com/cricket/live-blog/12040/13628240/south-africa-vs-england-second-test-day-four-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
+    "https://sport.ua/news/938021-karlos-alkaras-lorentso-muzetti-smotret-onlayn-live-translyatsiya",
+    "https://sport.ua/news/938344-kapitan-pszh-edva-snova-ne-stal-zhertvoy-ogrableniya",
+    "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+    "https://sport.ua/news/938168-ronni-osallivan-proigral-dramatichniy-final-british-open-sredi-veteranov",
+    "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
   ],
   "today_news": [
     {
@@ -35,6 +37,15 @@
       "image": "https://pic.sport.ua/images/news/0/23/18/orig_923765-1794386099.jpg",
       "source": "sport.ua",
       "published": "2026-12-30T04:57:00+02:00"
+    },
+    {
+      "category": "Технології та ШІ",
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "description": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The […]",
+      "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "image": null,
+      "source": "www.theverge.com",
+      "published": "2026-12-30T01:24:45+02:00"
     }
   ]
 }
