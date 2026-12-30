@@ -168,6 +168,19 @@
       },
       "status": "pending",
       "message_id": 15
+    },
+    "33b689fa73900164": {
+      "item": {
+        "category": "Український спорт",
+        "title": "Фулхэм – Арсенал – 1:2. Лондонское дерби. Видео голов и обзор матча",
+        "description": "Смотрите видеообзор поединка АПЛ",
+        "link": "https://sport.ua/news/938708-fulhem-arsenal-1-2-londonskoe-derbi-video-golov-i-obzor-matcha",
+        "image": "https://pic.sport.ua/images/news/0/23/93/orig_938708-1798673359.jpg",
+        "source": "sport.ua",
+        "published": "2026-12-31T01:29:00+02:00"
+      },
+      "status": "pending",
+      "message_id": 16
     }
   }
 }

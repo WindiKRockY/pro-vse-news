@@ -1,11 +1,12 @@
 {
-  "updated_at": "2026-12-31T01:20:44.944882+02:00",
+  "updated_at": "2026-12-31T01:32:24.111699+02:00",
   "total_found": 105,
-  "total_today": 1,
+  "total_today": 2,
   "daily_limit": 20,
   "selected_this_run": 1,
   "categories": {
-    "Спорт": 1
+    "Спорт": 1,
+    "Український спорт": 1
   },
   "news": [
     {
@@ -16,6 +17,15 @@
       "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvtwg3.jpg",
       "source": "www.bbc.co.uk",
       "published": "2026-12-31T02:06:04+02:00"
+    },
+    {
+      "category": "Український спорт",
+      "title": "Фулхэм – Арсенал – 1:2. Лондонское дерби. Видео голов и обзор матча",
+      "description": "Смотрите видеообзор поединка АПЛ",
+      "link": "https://sport.ua/news/938708-fulhem-arsenal-1-2-londonskoe-derbi-video-golov-i-obzor-matcha",
+      "image": "https://pic.sport.ua/images/news/0/23/93/orig_938708-1798673359.jpg",
+      "source": "sport.ua",
+      "published": "2026-12-31T01:29:00+02:00"
     }
   ]
 }
