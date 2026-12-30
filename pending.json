@@ -129,6 +129,19 @@
       },
       "status": "pending",
       "message_id": 12
+    },
+    "7bc8084f62aabed6": {
+      "item": {
+        "category": "Український спорт",
+        "title": "Арда Туран нашел нового забивного нападающего для Шахтера",
+        "description": "Канте может получить шанс в основной команде",
+        "link": "https://sport.ua/news/923765-arda-turan-nashel-novogo-rezultativnogo-napadayushchego-dlya-shahtera",
+        "image": "https://pic.sport.ua/images/news/0/23/18/orig_923765-1794386099.jpg",
+        "source": "sport.ua",
+        "published": "2026-12-30T04:57:00+02:00"
+      },
+      "status": "pending",
+      "message_id": 13
     }
   }
 }

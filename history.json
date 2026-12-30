@@ -1,19 +1,21 @@
 {
   "date": "2026-12-30",
   "counts": {
-    "Спорт": 1
+    "Спорт": 1,
+    "Український спорт": 1
   },
   "seen": [
-    "https://www.hltv.org/news/46326/top-20-players-of-2026-niko-15",
-    "https://sport.ua/news/938021-karlos-alkaras-lorentso-muzetti-smotret-onlayn-live-translyatsiya",
+    "https://sport.ua/news/923765-arda-turan-nashel-novogo-rezultativnogo-napadayushchego-dlya-shahtera",
     "https://sport.ua/news/938168-ronni-osallivan-proigral-dramatichniy-final-british-open-sredi-veteranov",
+    "https://sport.ua/news/938021-karlos-alkaras-lorentso-muzetti-smotret-onlayn-live-translyatsiya",
     "https://www.skysports.com/darts/news/12040/13628301/world-darts-championship-stephen-bunting-dominates-raymond-van-barneveld-as-dave-chisnall-and-cam-crabtree-both-win",
     "https://www.skysports.com/cricket/live-blog/12040/13628240/south-africa-vs-england-second-test-day-four-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
-    "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
+    "https://www.hltv.org/news/46326/top-20-players-of-2026-niko-15",
     "https://www.hltv.org/news/46328/top-20-players-of-2026-heavygod-14",
+    "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
     "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
-    "https://sport.ua/news/938344-kapitan-pszh-edva-snova-ne-stal-zhertvoy-ogrableniya",
-    "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale"
+    "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
+    "https://sport.ua/news/938344-kapitan-pszh-edva-snova-ne-stal-zhertvoy-ogrableniya"
   ],
   "today_news": [
     {
@@ -24,6 +26,15 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/537d/live/36c53180-03ba-11f2-94e4-85c06d6c7043.png",
       "source": "www.bbc.co.uk",
       "published": "2026-12-30T00:32:54+02:00"
+    },
+    {
+      "category": "Український спорт",
+      "title": "Арда Туран нашел нового забивного нападающего для Шахтера",
+      "description": "Канте может получить шанс в основной команде",
+      "link": "https://sport.ua/news/923765-arda-turan-nashel-novogo-rezultativnogo-napadayushchego-dlya-shahtera",
+      "image": "https://pic.sport.ua/images/news/0/23/18/orig_923765-1794386099.jpg",
+      "source": "sport.ua",
+      "published": "2026-12-30T04:57:00+02:00"
     }
   ]
 }
