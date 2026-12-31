@@ -2,23 +2,25 @@
   "date": "2026-12-31",
   "counts": {
     "Спорт": 1,
-    "Український спорт": 1
+    "Український спорт": 1,
+    "Технології та ШІ": 1
   },
   "seen": [
+    "https://www.hltv.org/news/46328/top-20-players-of-2026-heavygod-14",
+    "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
     "https://www.hltv.org/news/46326/top-20-players-of-2026-niko-15",
     "https://www.skysports.com/darts/news/12040/13628301/world-darts-championship-stephen-bunting-dominates-raymond-van-barneveld-as-dave-chisnall-and-cam-crabtree-both-win",
+    "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
     "https://www.bbc.co.uk/iplayer/episode/m0035zxm?at_medium=RSS&at_campaign=rss",
+    "https://sport.ua/news/923765-arda-turan-nashel-novogo-rezultativnogo-napadayushchego-dlya-shahtera",
+    "https://sport.ua/news/938021-karlos-alkaras-lorentso-muzetti-smotret-onlayn-live-translyatsiya",
     "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
+    "https://sport.ua/news/938344-kapitan-pszh-edva-snova-ne-stal-zhertvoy-ogrableniya",
     "https://www.skysports.com/cricket/live-blog/12040/13628240/south-africa-vs-england-second-test-day-four-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
     "https://sport.ua/news/938168-ronni-osallivan-proigral-dramatichniy-final-british-open-sredi-veteranov",
     "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
-    "https://sport.ua/news/923765-arda-turan-nashel-novogo-rezultativnogo-napadayushchego-dlya-shahtera",
-    "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-    "https://sport.ua/news/938344-kapitan-pszh-edva-snova-ne-stal-zhertvoy-ogrableniya",
     "https://sport.ua/news/938708-fulhem-arsenal-1-2-londonskoe-derbi-video-golov-i-obzor-matcha",
-    "https://www.hltv.org/news/46328/top-20-players-of-2026-heavygod-14",
-    "https://sport.ua/news/938021-karlos-alkaras-lorentso-muzetti-smotret-onlayn-live-translyatsiya",
-    "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
+    "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
   ],
   "today_news": [
     {
@@ -38,6 +40,15 @@
       "image": "https://pic.sport.ua/images/news/0/23/93/orig_938708-1798673359.jpg",
       "source": "sport.ua",
       "published": "2026-12-31T01:29:00+02:00"
+    },
+    {
+      "category": "Технології та ШІ",
+      "title": "The EPA won’t pull the plug on its online archive just yet",
+      "description": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive, which scientists and advocates rely on […]",
+      "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+      "image": null,
+      "source": "www.theverge.com",
+      "published": "2026-12-31T00:59:07+02:00"
     }
   ]
 }
