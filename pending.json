@@ -194,6 +194,19 @@
       },
       "status": "pending",
       "message_id": 17
+    },
+    "8cd33f765b930c7f": {
+      "item": {
+        "category": "Кіберспорт",
+        "title": "TYLOO confirm z4KR signing",
+        "description": "The Chinese AWPer embarks on a new challenge after over seven years with Lynn Vision.",
+        "link": "https://www.hltv.org/news/46334/tyloo-confirm-z4kr-signing",
+        "image": "https://img-cdn.hltv.org/gallerypicture/_AZBu6UaVP2ZZiOz6Vxvp0.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=a900a0b12b193a736901209fb0fcfdfe",
+        "source": "www.hltv.org",
+        "published": "2026-12-31T11:04:00+02:00"
+      },
+      "status": "pending",
+      "message_id": 18
     }
   }
 }

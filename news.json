@@ -1,13 +1,14 @@
 {
-  "updated_at": "2026-12-31T05:51:54.637374+02:00",
-  "total_found": 109,
-  "total_today": 3,
+  "updated_at": "2026-12-31T13:41:31.831373+02:00",
+  "total_found": 113,
+  "total_today": 4,
   "daily_limit": 20,
   "selected_this_run": 1,
   "categories": {
     "Спорт": 1,
     "Український спорт": 1,
-    "Технології та ШІ": 1
+    "Технології та ШІ": 1,
+    "Кіберспорт": 1
   },
   "news": [
     {
@@ -36,6 +37,15 @@
       "image": null,
       "source": "www.theverge.com",
       "published": "2026-12-31T00:59:07+02:00"
+    },
+    {
+      "category": "Кіберспорт",
+      "title": "TYLOO confirm z4KR signing",
+      "description": "The Chinese AWPer embarks on a new challenge after over seven years with Lynn Vision.",
+      "link": "https://www.hltv.org/news/46334/tyloo-confirm-z4kr-signing",
+      "image": "https://img-cdn.hltv.org/gallerypicture/_AZBu6UaVP2ZZiOz6Vxvp0.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=a900a0b12b193a736901209fb0fcfdfe",
+      "source": "www.hltv.org",
+      "published": "2026-12-31T11:04:00+02:00"
     }
   ]
 }
