@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-31T13:41:31.831373+02:00",
-  "total_found": 113,
-  "total_today": 4,
+  "updated_at": "2026-12-31T21:01:43.866696+02:00",
+  "total_found": 111,
+  "total_today": 5,
   "daily_limit": 20,
   "selected_this_run": 1,
   "categories": {
-    "Спорт": 1,
+    "Спорт": 2,
     "Український спорт": 1,
     "Технології та ШІ": 1,
     "Кіберспорт": 1
@@ -46,6 +46,15 @@
       "image": "https://img-cdn.hltv.org/gallerypicture/_AZBu6UaVP2ZZiOz6Vxvp0.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=a900a0b12b193a736901209fb0fcfdfe",
       "source": "www.hltv.org",
       "published": "2026-12-31T11:04:00+02:00"
+    },
+    {
+      "category": "Спорт",
+      "title": "Everton aiming to have new owners by summer 2027",
+      "description": "Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d34f/live/e6d10740-0539-11f2-857b-116d6e26972c.jpg",
+      "source": "www.bbc.co.uk",
+      "published": "2026-12-31T19:01:59+02:00"
     }
   ]
 }

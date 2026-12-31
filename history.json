@@ -1,28 +1,29 @@
 {
   "date": "2026-12-31",
   "counts": {
-    "Спорт": 1,
+    "Спорт": 2,
     "Український спорт": 1,
     "Технології та ШІ": 1,
     "Кіберспорт": 1
   },
   "seen": [
-    "https://www.hltv.org/news/46328/top-20-players-of-2026-heavygod-14",
-    "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
-    "https://sport.ua/news/938344-kapitan-pszh-edva-snova-ne-stal-zhertvoy-ogrableniya",
-    "https://www.hltv.org/news/46326/top-20-players-of-2026-niko-15",
-    "https://sport.ua/news/923765-arda-turan-nashel-novogo-rezultativnogo-napadayushchego-dlya-shahtera",
+    "https://sport.ua/news/938021-karlos-alkaras-lorentso-muzetti-smotret-onlayn-live-translyatsiya",
     "https://sport.ua/news/938168-ronni-osallivan-proigral-dramatichniy-final-british-open-sredi-veteranov",
+    "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+    "https://www.hltv.org/news/46334/tyloo-confirm-z4kr-signing",
+    "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
+    "https://www.hltv.org/news/46326/top-20-players-of-2026-niko-15",
+    "https://sport.ua/news/938344-kapitan-pszh-edva-snova-ne-stal-zhertvoy-ogrableniya",
+    "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+    "https://sport.ua/news/923765-arda-turan-nashel-novogo-rezultativnogo-napadayushchego-dlya-shahtera",
     "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
-    "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
-    "https://sport.ua/news/938708-fulhem-arsenal-1-2-londonskoe-derbi-video-golov-i-obzor-matcha",
     "https://www.skysports.com/cricket/live-blog/12040/13628240/south-africa-vs-england-second-test-day-four-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
     "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-    "https://sport.ua/news/938021-karlos-alkaras-lorentso-muzetti-smotret-onlayn-live-translyatsiya",
-    "https://www.bbc.co.uk/iplayer/episode/m0035zxm?at_medium=RSS&at_campaign=rss",
+    "https://www.hltv.org/news/46328/top-20-players-of-2026-heavygod-14",
     "https://www.skysports.com/darts/news/12040/13628301/world-darts-championship-stephen-bunting-dominates-raymond-van-barneveld-as-dave-chisnall-and-cam-crabtree-both-win",
-    "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-    "https://www.hltv.org/news/46334/tyloo-confirm-z4kr-signing"
+    "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
+    "https://sport.ua/news/938708-fulhem-arsenal-1-2-londonskoe-derbi-video-golov-i-obzor-matcha",
+    "https://www.bbc.co.uk/iplayer/episode/m0035zxm?at_medium=RSS&at_campaign=rss"
   ],
   "today_news": [
     {
@@ -60,6 +61,15 @@
       "image": "https://img-cdn.hltv.org/gallerypicture/_AZBu6UaVP2ZZiOz6Vxvp0.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=a900a0b12b193a736901209fb0fcfdfe",
       "source": "www.hltv.org",
       "published": "2026-12-31T11:04:00+02:00"
+    },
+    {
+      "category": "Спорт",
+      "title": "Everton aiming to have new owners by summer 2027",
+      "description": "Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d34f/live/e6d10740-0539-11f2-857b-116d6e26972c.jpg",
+      "source": "www.bbc.co.uk",
+      "published": "2026-12-31T19:01:59+02:00"
     }
   ]
 }

@@ -207,6 +207,19 @@
       },
       "status": "pending",
       "message_id": 18
+    },
+    "2223ae801a28d508": {
+      "item": {
+        "category": "Спорт",
+        "title": "Everton aiming to have new owners by summer 2027",
+        "description": "Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d34f/live/e6d10740-0539-11f2-857b-116d6e26972c.jpg",
+        "source": "www.bbc.co.uk",
+        "published": "2026-12-31T19:01:59+02:00"
+      },
+      "status": "pending",
+      "message_id": 19
     }
   }
 }
