@@ -1,11 +1,12 @@
 {
-  "updated_at": "2027-01-01T02:23:57.147054+02:00",
-  "total_found": 111,
-  "total_today": 1,
+  "updated_at": "2027-01-01T09:24:02.249356+02:00",
+  "total_found": 104,
+  "total_today": 2,
   "daily_limit": 20,
   "selected_this_run": 1,
   "categories": {
-    "Український спорт": 1
+    "Український спорт": 1,
+    "Спорт": 1
   },
   "news": [
     {
@@ -16,6 +17,15 @@
       "image": "https://pic.sport.ua/images/news/0/23/87/orig_937584-1798315113.jpg",
       "source": "sport.ua",
       "published": "2027-01-01T02:12:00+02:00"
+    },
+    {
+      "category": "Спорт",
+      "title": "When are F1 teams launching 2027 cars and liveries?",
+      "description": "Keep up with all the latest confirmed dates for Formula 1 pre-season when teams will reveal their new cars and liveries for the 2027 campaign.",
+      "link": "https://www.skysports.com/f1/news/12040/13625328/f1-2027-car-and-livery-launch-dates-and-schedule-for-new-formula-1-season-including-f1-the-show-in-milan",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-f1-car-launch-audi_7436611.jpg?20261218152447",
+      "source": "www.skysports.com",
+      "published": "2027-01-01T09:00:00+02:00"
     }
   ]
 }
