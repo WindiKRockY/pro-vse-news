@@ -1,12 +1,13 @@
 {
-  "updated_at": "2027-01-01T09:24:02.249356+02:00",
-  "total_found": 104,
-  "total_today": 2,
+  "updated_at": "2027-01-01T17:56:42.324149+02:00",
+  "total_found": 100,
+  "total_today": 3,
   "daily_limit": 20,
   "selected_this_run": 1,
   "categories": {
     "Український спорт": 1,
-    "Спорт": 1
+    "Спорт": 1,
+    "Кіберспорт": 1
   },
   "news": [
     {
@@ -26,6 +27,15 @@
       "image": "https://e0.365dm.com/26/12/1920x1080/skysports-f1-car-launch-audi_7436611.jpg?20261218152447",
       "source": "www.skysports.com",
       "published": "2027-01-01T09:00:00+02:00"
+    },
+    {
+      "category": "Кіберспорт",
+      "title": "JBOEN returns to BIG to replace gr1ks*",
+      "description": "The Dane has been promoted to the main roster after a successful stint at FaZe.",
+      "link": "https://www.hltv.org/news/46340/jboen-returns-to-big-to-replace-gr1ks",
+      "image": "https://img-cdn.hltv.org/gallerypicture/dZfHOnoF9QsFz9mFXYJsA-.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=1313%2C0%2C6167%2C4103&w=800&s=491ed743dc99f6fd951a35950a0fd23b",
+      "source": "www.hltv.org",
+      "published": "2027-01-01T16:35:00+02:00"
     }
   ]
 }

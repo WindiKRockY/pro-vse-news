@@ -246,6 +246,19 @@
       },
       "status": "pending",
       "message_id": 21
+    },
+    "3fedb1b3a8e9aa02": {
+      "item": {
+        "category": "Кіберспорт",
+        "title": "JBOEN returns to BIG to replace gr1ks*",
+        "description": "The Dane has been promoted to the main roster after a successful stint at FaZe.",
+        "link": "https://www.hltv.org/news/46340/jboen-returns-to-big-to-replace-gr1ks",
+        "image": "https://img-cdn.hltv.org/gallerypicture/dZfHOnoF9QsFz9mFXYJsA-.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=1313%2C0%2C6167%2C4103&w=800&s=491ed743dc99f6fd951a35950a0fd23b",
+        "source": "www.hltv.org",
+        "published": "2027-01-01T16:35:00+02:00"
+      },
+      "status": "pending",
+      "message_id": 22
     }
   }
 }
