@@ -1,75 +1,37 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "counts": {
-    "Спорт": 2,
-    "Український спорт": 1,
-    "Технології та ШІ": 1,
-    "Кіберспорт": 1
+    "Український спорт": 1
   },
   "seen": [
-    "https://sport.ua/news/938021-karlos-alkaras-lorentso-muzetti-smotret-onlayn-live-translyatsiya",
-    "https://sport.ua/news/938168-ronni-osallivan-proigral-dramatichniy-final-british-open-sredi-veteranov",
-    "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-    "https://www.hltv.org/news/46334/tyloo-confirm-z4kr-signing",
-    "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
     "https://www.hltv.org/news/46326/top-20-players-of-2026-niko-15",
-    "https://sport.ua/news/938344-kapitan-pszh-edva-snova-ne-stal-zhertvoy-ogrableniya",
-    "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
-    "https://sport.ua/news/923765-arda-turan-nashel-novogo-rezultativnogo-napadayushchego-dlya-shahtera",
-    "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
-    "https://www.skysports.com/cricket/live-blog/12040/13628240/south-africa-vs-england-second-test-day-four-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
-    "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-    "https://www.hltv.org/news/46328/top-20-players-of-2026-heavygod-14",
-    "https://www.skysports.com/darts/news/12040/13628301/world-darts-championship-stephen-bunting-dominates-raymond-van-barneveld-as-dave-chisnall-and-cam-crabtree-both-win",
+    "https://www.hltv.org/news/46334/tyloo-confirm-z4kr-signing",
     "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
+    "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+    "https://sport.ua/news/923765-arda-turan-nashel-novogo-rezultativnogo-napadayushchego-dlya-shahtera",
+    "https://www.skysports.com/darts/news/12040/13628301/world-darts-championship-stephen-bunting-dominates-raymond-van-barneveld-as-dave-chisnall-and-cam-crabtree-both-win",
     "https://sport.ua/news/938708-fulhem-arsenal-1-2-londonskoe-derbi-video-golov-i-obzor-matcha",
-    "https://www.bbc.co.uk/iplayer/episode/m0035zxm?at_medium=RSS&at_campaign=rss"
+    "https://www.skysports.com/cricket/live-blog/12040/13628240/south-africa-vs-england-second-test-day-four-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
+    "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
+    "https://sport.ua/news/938021-karlos-alkaras-lorentso-muzetti-smotret-onlayn-live-translyatsiya",
+    "https://sport.ua/news/938344-kapitan-pszh-edva-snova-ne-stal-zhertvoy-ogrableniya",
+    "https://www.hltv.org/news/46328/top-20-players-of-2026-heavygod-14",
+    "https://www.bbc.co.uk/iplayer/episode/m0035zxm?at_medium=RSS&at_campaign=rss",
+    "https://sport.ua/news/937584-sabo-zvezdnomu-ukraintsu-luchshe-zavershit-karyeru-chem-idti-v-takoy-klub",
+    "https://sport.ua/news/938168-ronni-osallivan-proigral-dramatichniy-final-british-open-sredi-veteranov",
+    "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+    "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+    "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
   ],
   "today_news": [
     {
-      "category": "Спорт",
-      "title": "Match of the Day: Premier League highlights",
-      "description": "All the goals from the final round of Premier League fixtures in 2026.",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0035zxm?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvtwg3.jpg",
-      "source": "www.bbc.co.uk",
-      "published": "2026-12-31T02:06:04+02:00"
-    },
-    {
       "category": "Український спорт",
-      "title": "Фулхэм – Арсенал – 1:2. Лондонское дерби. Видео голов и обзор матча",
-      "description": "Смотрите видеообзор поединка АПЛ",
-      "link": "https://sport.ua/news/938708-fulhem-arsenal-1-2-londonskoe-derbi-video-golov-i-obzor-matcha",
-      "image": "https://pic.sport.ua/images/news/0/23/93/orig_938708-1798673359.jpg",
+      "title": "САБО – звездному украинцу: «Лучше завершить карьеру, чем идти в такой клуб»",
+      "description": "Известный тренер прокомментировал переход Зинченко в «Антверпен»",
+      "link": "https://sport.ua/news/937584-sabo-zvezdnomu-ukraintsu-luchshe-zavershit-karyeru-chem-idti-v-takoy-klub",
+      "image": "https://pic.sport.ua/images/news/0/23/87/orig_937584-1798315113.jpg",
       "source": "sport.ua",
-      "published": "2026-12-31T01:29:00+02:00"
-    },
-    {
-      "category": "Технології та ШІ",
-      "title": "The EPA won’t pull the plug on its online archive just yet",
-      "description": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive, which scientists and advocates rely on […]",
-      "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-      "image": null,
-      "source": "www.theverge.com",
-      "published": "2026-12-31T00:59:07+02:00"
-    },
-    {
-      "category": "Кіберспорт",
-      "title": "TYLOO confirm z4KR signing",
-      "description": "The Chinese AWPer embarks on a new challenge after over seven years with Lynn Vision.",
-      "link": "https://www.hltv.org/news/46334/tyloo-confirm-z4kr-signing",
-      "image": "https://img-cdn.hltv.org/gallerypicture/_AZBu6UaVP2ZZiOz6Vxvp0.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=473&q=75&w=800&s=a900a0b12b193a736901209fb0fcfdfe",
-      "source": "www.hltv.org",
-      "published": "2026-12-31T11:04:00+02:00"
-    },
-    {
-      "category": "Спорт",
-      "title": "Everton aiming to have new owners by summer 2027",
-      "description": "Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d34f/live/e6d10740-0539-11f2-857b-116d6e26972c.jpg",
-      "source": "www.bbc.co.uk",
-      "published": "2026-12-31T19:01:59+02:00"
+      "published": "2027-01-01T02:12:00+02:00"
     }
   ]
 }

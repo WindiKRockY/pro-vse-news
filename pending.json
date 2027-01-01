@@ -220,6 +220,19 @@
       },
       "status": "pending",
       "message_id": 19
+    },
+    "88b809e744247503": {
+      "item": {
+        "category": "Український спорт",
+        "title": "САБО – звездному украинцу: «Лучше завершить карьеру, чем идти в такой клуб»",
+        "description": "Известный тренер прокомментировал переход Зинченко в «Антверпен»",
+        "link": "https://sport.ua/news/937584-sabo-zvezdnomu-ukraintsu-luchshe-zavershit-karyeru-chem-idti-v-takoy-klub",
+        "image": "https://pic.sport.ua/images/news/0/23/87/orig_937584-1798315113.jpg",
+        "source": "sport.ua",
+        "published": "2027-01-01T02:12:00+02:00"
+      },
+      "status": "pending",
+      "message_id": 20
     }
   }
 }
