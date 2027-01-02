@@ -2,32 +2,34 @@
   "date": "2027-01-02",
   "counts": {
     "Український спорт": 1,
-    "Спорт": 1
+    "Спорт": 1,
+    "Кіберспорт": 1
   },
   "seen": [
-    "https://sport.ua/news/938021-karlos-alkaras-lorentso-muzetti-smotret-onlayn-live-translyatsiya",
-    "https://www.hltv.org/news/46340/jboen-returns-to-big-to-replace-gr1ks",
-    "https://www.hltv.org/news/46326/top-20-players-of-2026-niko-15",
-    "https://www.hltv.org/news/46328/top-20-players-of-2026-heavygod-14",
     "https://sport.ua/news/938344-kapitan-pszh-edva-snova-ne-stal-zhertvoy-ogrableniya",
-    "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
-    "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-    "https://www.skysports.com/cricket/news/12040/13629301/india-urged-to-give-vaibhav-sooryavanshi-15-test-debut-vs-australia-with-greg-chappell-saying-he-could-win-match-on-his-own",
-    "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
-    "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-    "https://sport.ua/news/938384-matsey-kendzerek-oni-otkazalis-rabotat-so-mnoy-v-dinamo",
-    "https://sport.ua/news/937584-sabo-zvezdnomu-ukraintsu-luchshe-zavershit-karyeru-chem-idti-v-takoy-klub",
-    "https://www.skysports.com/darts/news/12040/13628301/world-darts-championship-stephen-bunting-dominates-raymond-van-barneveld-as-dave-chisnall-and-cam-crabtree-both-win",
-    "https://sport.ua/news/938168-ronni-osallivan-proigral-dramatichniy-final-british-open-sredi-veteranov",
-    "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
-    "https://www.skysports.com/f1/news/12040/13625328/f1-2027-car-and-livery-launch-dates-and-schedule-for-new-formula-1-season-including-f1-the-show-in-milan",
-    "https://www.skysports.com/cricket/live-blog/12040/13628240/south-africa-vs-england-second-test-day-four-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
-    "https://www.hltv.org/news/46334/tyloo-confirm-z4kr-signing",
-    "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
     "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
-    "https://www.bbc.co.uk/iplayer/episode/m0035zxm?at_medium=RSS&at_campaign=rss",
     "https://sport.ua/news/923765-arda-turan-nashel-novogo-rezultativnogo-napadayushchego-dlya-shahtera",
-    "https://sport.ua/news/938708-fulhem-arsenal-1-2-londonskoe-derbi-video-golov-i-obzor-matcha"
+    "https://www.skysports.com/f1/news/12040/13625328/f1-2027-car-and-livery-launch-dates-and-schedule-for-new-formula-1-season-including-f1-the-show-in-milan",
+    "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "https://sport.ua/news/937584-sabo-zvezdnomu-ukraintsu-luchshe-zavershit-karyeru-chem-idti-v-takoy-klub",
+    "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+    "https://www.skysports.com/darts/news/12040/13628301/world-darts-championship-stephen-bunting-dominates-raymond-van-barneveld-as-dave-chisnall-and-cam-crabtree-both-win",
+    "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
+    "https://sport.ua/news/938384-matsey-kendzerek-oni-otkazalis-rabotat-so-mnoy-v-dinamo",
+    "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
+    "https://sport.ua/news/938021-karlos-alkaras-lorentso-muzetti-smotret-onlayn-live-translyatsiya",
+    "https://www.skysports.com/cricket/live-blog/12040/13628240/south-africa-vs-england-second-test-day-four-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
+    "https://www.hltv.org/news/46344/top-20-players-of-2026-kyousuke-10",
+    "https://sport.ua/news/938708-fulhem-arsenal-1-2-londonskoe-derbi-video-golov-i-obzor-matcha",
+    "https://www.hltv.org/news/46328/top-20-players-of-2026-heavygod-14",
+    "https://www.hltv.org/news/46334/tyloo-confirm-z4kr-signing",
+    "https://www.bbc.co.uk/iplayer/episode/m0035zxm?at_medium=RSS&at_campaign=rss",
+    "https://www.skysports.com/cricket/news/12040/13629301/india-urged-to-give-vaibhav-sooryavanshi-15-test-debut-vs-australia-with-greg-chappell-saying-he-could-win-match-on-his-own",
+    "https://www.hltv.org/news/46340/jboen-returns-to-big-to-replace-gr1ks",
+    "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+    "https://www.hltv.org/news/46326/top-20-players-of-2026-niko-15",
+    "https://sport.ua/news/938168-ronni-osallivan-proigral-dramatichniy-final-british-open-sredi-veteranov",
+    "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale"
   ],
   "today_news": [
     {
@@ -47,6 +49,15 @@
       "image": "https://e1.365dm.com/26/07/1920x1080/skysports-sooryavanshi-india_7289549.jpg?20260704170757",
       "source": "www.skysports.com",
       "published": "2027-01-02T10:45:00+02:00"
+    },
+    {
+      "category": "Кіберспорт",
+      "title": "Top 20 players of 2026: kyousuke (10)",
+      "description": "kyousuke makes his debut in the Top 20 after earning three very strong EVPs and posting excellent individual numbers in his first full year with Falcons. The list is brought to you by 1xBet, SkinClub and ATK Gear.",
+      "link": "https://www.hltv.org/news/46344/top-20-players-of-2026-kyousuke-10",
+      "image": "https://img-cdn.hltv.org/gallerypicture/D2zEChbiE6tjQMib7FFRqv.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=929%2C45%2C2227%2C1480&w=800&s=46e89cfa4436ea8f96b74945bb135e72",
+      "source": "www.hltv.org",
+      "published": "2027-01-02T18:00:00+02:00"
     }
   ]
 }

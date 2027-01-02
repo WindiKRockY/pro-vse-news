@@ -1,12 +1,13 @@
 {
-  "updated_at": "2027-01-02T11:27:50.693853+02:00",
-  "total_found": 101,
-  "total_today": 2,
+  "updated_at": "2027-01-02T18:34:27.563317+02:00",
+  "total_found": 95,
+  "total_today": 3,
   "daily_limit": 20,
   "selected_this_run": 1,
   "categories": {
     "Український спорт": 1,
-    "Спорт": 1
+    "Спорт": 1,
+    "Кіберспорт": 1
   },
   "news": [
     {
@@ -26,6 +27,15 @@
       "image": "https://e1.365dm.com/26/07/1920x1080/skysports-sooryavanshi-india_7289549.jpg?20260704170757",
       "source": "www.skysports.com",
       "published": "2027-01-02T10:45:00+02:00"
+    },
+    {
+      "category": "Кіберспорт",
+      "title": "Top 20 players of 2026: kyousuke (10)",
+      "description": "kyousuke makes his debut in the Top 20 after earning three very strong EVPs and posting excellent individual numbers in his first full year with Falcons. The list is brought to you by 1xBet, SkinClub and ATK Gear.",
+      "link": "https://www.hltv.org/news/46344/top-20-players-of-2026-kyousuke-10",
+      "image": "https://img-cdn.hltv.org/gallerypicture/D2zEChbiE6tjQMib7FFRqv.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=929%2C45%2C2227%2C1480&w=800&s=46e89cfa4436ea8f96b74945bb135e72",
+      "source": "www.hltv.org",
+      "published": "2027-01-02T18:00:00+02:00"
     }
   ]
 }
