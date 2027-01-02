@@ -1,11 +1,12 @@
 {
-  "updated_at": "2027-01-02T04:26:25.892786+02:00",
-  "total_found": 102,
-  "total_today": 1,
+  "updated_at": "2027-01-02T11:27:50.693853+02:00",
+  "total_found": 101,
+  "total_today": 2,
   "daily_limit": 20,
   "selected_this_run": 1,
   "categories": {
-    "Український спорт": 1
+    "Український спорт": 1,
+    "Спорт": 1
   },
   "news": [
     {
@@ -16,6 +17,15 @@
       "image": "https://pic.sport.ua/images/news/0/23/91/orig_938384-1798644697.jpg",
       "source": "sport.ua",
       "published": "2027-01-02T04:12:00+02:00"
+    },
+    {
+      "category": "Спорт",
+      "title": "India urged to give Sooryavanshi, 15, Test debut against Australia",
+      "description": "India should give 15-year-old batting star Vaibhav Sooryavanshi a Test debut in the five-match series at home to Australia, says former Baggy Greens captain Greg Chappell.",
+      "link": "https://www.skysports.com/cricket/news/12040/13629301/india-urged-to-give-vaibhav-sooryavanshi-15-test-debut-vs-australia-with-greg-chappell-saying-he-could-win-match-on-his-own",
+      "image": "https://e1.365dm.com/26/07/1920x1080/skysports-sooryavanshi-india_7289549.jpg?20260704170757",
+      "source": "www.skysports.com",
+      "published": "2027-01-02T10:45:00+02:00"
     }
   ]
 }
