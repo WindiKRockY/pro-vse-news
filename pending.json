@@ -272,6 +272,19 @@
       },
       "status": "pending",
       "message_id": 23
+    },
+    "c3e89a39610e1a6f": {
+      "item": {
+        "category": "Український спорт",
+        "title": "Мацей КЕНДЗЕРЕК: «Они отказались работать со мной в Динамо»",
+        "description": "Польский тренер – о трудностях при формировании тренерского штаба",
+        "link": "https://sport.ua/news/938384-matsey-kendzerek-oni-otkazalis-rabotat-so-mnoy-v-dinamo",
+        "image": "https://pic.sport.ua/images/news/0/23/91/orig_938384-1798644697.jpg",
+        "source": "sport.ua",
+        "published": "2027-01-02T04:12:00+02:00"
+      },
+      "status": "pending",
+      "message_id": 24
     }
   }
 }

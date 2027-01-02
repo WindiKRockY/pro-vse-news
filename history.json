@@ -1,70 +1,41 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "counts": {
-    "Український спорт": 1,
-    "Спорт": 1,
-    "Кіберспорт": 1,
-    "Технології та ШІ": 1
+    "Український спорт": 1
   },
   "seen": [
-    "https://sport.ua/news/938344-kapitan-pszh-edva-snova-ne-stal-zhertvoy-ogrableniya",
-    "https://www.skysports.com/cricket/live-blog/12040/13628240/south-africa-vs-england-second-test-day-four-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
-    "https://www.hltv.org/news/46326/top-20-players-of-2026-niko-15",
-    "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
-    "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
-    "https://sport.ua/news/938168-ronni-osallivan-proigral-dramatichniy-final-british-open-sredi-veteranov",
-    "https://www.skysports.com/darts/news/12040/13628301/world-darts-championship-stephen-bunting-dominates-raymond-van-barneveld-as-dave-chisnall-and-cam-crabtree-both-win",
+    "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
+    "https://sport.ua/news/938708-fulhem-arsenal-1-2-londonskoe-derbi-video-golov-i-obzor-matcha",
     "https://www.hltv.org/news/46328/top-20-players-of-2026-heavygod-14",
     "https://www.skysports.com/f1/news/12040/13625328/f1-2027-car-and-livery-launch-dates-and-schedule-for-new-formula-1-season-including-f1-the-show-in-milan",
-    "https://www.hltv.org/news/46334/tyloo-confirm-z4kr-signing",
+    "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
     "https://sport.ua/news/938021-karlos-alkaras-lorentso-muzetti-smotret-onlayn-live-translyatsiya",
-    "https://sport.ua/news/937584-sabo-zvezdnomu-ukraintsu-luchshe-zavershit-karyeru-chem-idti-v-takoy-klub",
-    "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+    "https://www.hltv.org/news/46326/top-20-players-of-2026-niko-15",
+    "https://www.skysports.com/darts/news/12040/13628301/world-darts-championship-stephen-bunting-dominates-raymond-van-barneveld-as-dave-chisnall-and-cam-crabtree-both-win",
+    "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
     "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
     "https://www.hltv.org/news/46340/jboen-returns-to-big-to-replace-gr1ks",
+    "https://sport.ua/news/938344-kapitan-pszh-edva-snova-ne-stal-zhertvoy-ogrableniya",
+    "https://www.skysports.com/cricket/live-blog/12040/13628240/south-africa-vs-england-second-test-day-four-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
+    "https://www.hltv.org/news/46334/tyloo-confirm-z4kr-signing",
+    "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+    "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+    "https://sport.ua/news/937584-sabo-zvezdnomu-ukraintsu-luchshe-zavershit-karyeru-chem-idti-v-takoy-klub",
     "https://sport.ua/news/923765-arda-turan-nashel-novogo-rezultativnogo-napadayushchego-dlya-shahtera",
     "https://www.bbc.co.uk/iplayer/episode/m0035zxm?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
-    "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-    "https://sport.ua/news/938708-fulhem-arsenal-1-2-londonskoe-derbi-video-golov-i-obzor-matcha"
+    "https://sport.ua/news/938168-ronni-osallivan-proigral-dramatichniy-final-british-open-sredi-veteranov",
+    "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+    "https://sport.ua/news/938384-matsey-kendzerek-oni-otkazalis-rabotat-so-mnoy-v-dinamo"
   ],
   "today_news": [
     {
       "category": "Український спорт",
-      "title": "САБО – звездному украинцу: «Лучше завершить карьеру, чем идти в такой клуб»",
-      "description": "Известный тренер прокомментировал переход Зинченко в «Антверпен»",
-      "link": "https://sport.ua/news/937584-sabo-zvezdnomu-ukraintsu-luchshe-zavershit-karyeru-chem-idti-v-takoy-klub",
-      "image": "https://pic.sport.ua/images/news/0/23/87/orig_937584-1798315113.jpg",
+      "title": "Мацей КЕНДЗЕРЕК: «Они отказались работать со мной в Динамо»",
+      "description": "Польский тренер – о трудностях при формировании тренерского штаба",
+      "link": "https://sport.ua/news/938384-matsey-kendzerek-oni-otkazalis-rabotat-so-mnoy-v-dinamo",
+      "image": "https://pic.sport.ua/images/news/0/23/91/orig_938384-1798644697.jpg",
       "source": "sport.ua",
-      "published": "2027-01-01T02:12:00+02:00"
-    },
-    {
-      "category": "Спорт",
-      "title": "When are F1 teams launching 2027 cars and liveries?",
-      "description": "Keep up with all the latest confirmed dates for Formula 1 pre-season when teams will reveal their new cars and liveries for the 2027 campaign.",
-      "link": "https://www.skysports.com/f1/news/12040/13625328/f1-2027-car-and-livery-launch-dates-and-schedule-for-new-formula-1-season-including-f1-the-show-in-milan",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-f1-car-launch-audi_7436611.jpg?20261218152447",
-      "source": "www.skysports.com",
-      "published": "2027-01-01T09:00:00+02:00"
-    },
-    {
-      "category": "Кіберспорт",
-      "title": "JBOEN returns to BIG to replace gr1ks*",
-      "description": "The Dane has been promoted to the main roster after a successful stint at FaZe.",
-      "link": "https://www.hltv.org/news/46340/jboen-returns-to-big-to-replace-gr1ks",
-      "image": "https://img-cdn.hltv.org/gallerypicture/dZfHOnoF9QsFz9mFXYJsA-.jpg?auto=compress&ixlib=java-2.1.0&m=%2Fm.png&mw=107&mx=20&my=472&q=75&rect=1313%2C0%2C6167%2C4103&w=800&s=491ed743dc99f6fd951a35950a0fd23b",
-      "source": "www.hltv.org",
-      "published": "2027-01-01T16:35:00+02:00"
-    },
-    {
-      "category": "Технології та ШІ",
-      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
-      "description": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
-      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
-      "image": null,
-      "source": "www.theverge.com",
-      "published": "2027-01-01T23:08:31+02:00"
+      "published": "2027-01-02T04:12:00+02:00"
     }
   ]
 }
